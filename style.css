@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blanchedalmond;
+    height: 100vh;
+    font-size: 1.5rem;
+    font-family: sans-serif;
+}
+.container{
+    background-color: #fff;
+    border-radius: 10px;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+    width: 100%;
+    max-width: 600px;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    position: absolute;
+}
+.screen{
+    display: none;
+}
+.active{
+    display: block;
+    text-align: center;
+}
+.screen h1{
+    margin: 10px;
+    color: rgb(243, 154, 45);
+}
+button{
+    margin: 20px;
+    padding: 10px 20px;
+    border: 2px solid rgb(233, 145, 37);
+    border-radius: 5px;
+    color: #fff;
+    background-color: rgb(243, 154, 45);
+    font-size: 24px;
+}
+button:hover{
+    background-color: rgb(227, 129, 9);
+}
+.quiz-header{
+    margin: 30px;
+    color: rgb(243, 154, 45);
+}
+.quiz-info{
+    display: flex;
+    justify-content: space-between;
+}
+.answer-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.answer-btn{
+    background-color: rgb(248, 240, 229);
+    text-align: left;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 2px solid rgb(232, 219, 200);
+    border-radius: 10px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+.answer-btn:hover{
+    background-color: rgb(233, 225, 215);
+}
+.answer-btn.correct{
+    color: rgb(27, 163, 27);
+    background-color: rgb(111, 223, 111);
+    border-color: rgb(67, 243, 67);
+}
+.answer-btn.incorrect{
+    color: rgb(240, 32, 32);
+    background-color: rgb(245, 98, 98);
+    border-color: rgb(241, 105, 105);
+}
+.progress-bar{
+    background-color: rgb(232, 219, 200);
+    height: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.progress{
+    width: 0%;
+    background-color: rgba(220, 77, 5, 0.893);
+    height: 10px;
+}
+.result-info{
+    background-color: rgb(248, 240, 229);
+    border-radius: 10px;
+    padding: 10px;
+}
+#result-message{
+    color: rgb(243, 154, 45);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 10px;
+}
+h1{
+    font-size: 2rem;
+}
+@media (max-width:500px){
+    h1{
+        font-size: 1rem;
+    }
+}
